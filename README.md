@@ -119,6 +119,7 @@ Consistent LeetCode problem-solving for DSA and interview preparation..
 | [3718-smallest-missing-multiple-of-k](https://github.com/Raj-PaTel-007/Leetcode-Solutions/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/Raj-PaTel-007/Leetcode-Solutions/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Raj-PaTel-007/Leetcode-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Raj-PaTel-007/Leetcode-Solutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Raj-PaTel-007/Leetcode-Solutions/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Raj-PaTel-007/Leetcode-Solutions/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [4066-maximum-equal-adjacent-pairs-after-at-most-one-replacement](https://github.com/Raj-PaTel-007/Leetcode-Solutions/tree/master/4066-maximum-equal-adjacent-pairs-after-at-most-one-replacement) |
@@ -440,6 +441,7 @@ Consistent LeetCode problem-solving for DSA and interview preparation..
 | [3393-count-paths-with-the-given-xor-value](https://github.com/Raj-PaTel-007/Leetcode-Solutions/tree/master/3393-count-paths-with-the-given-xor-value) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/Raj-PaTel-007/Leetcode-Solutions/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 | [3665-twisted-mirror-path-count](https://github.com/Raj-PaTel-007/Leetcode-Solutions/tree/master/3665-twisted-mirror-path-count) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Raj-PaTel-007/Leetcode-Solutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Raj-PaTel-007/Leetcode-Solutions/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Matrix
 |  |
