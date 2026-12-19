@@ -14,22 +14,12 @@ public:
 
         vector<long long> dp(n+1, LLONG_MAX);
         dp[0] = 0;
-
-        long long totalCost = prec[n];
-
-        for(int i = 1; i <= n; i++) {
-            for(int j = 0; j < i; j++) {
-
-                long long curr = pren[i] * (prec[i] - prec[j]);
-
-                if(j > 0) {
-                    curr += k * (totalCost - prec[j]);
-                }
-
-                dp[i] = min(dp[i], dp[j] + curr);
+        for(int i=1; i<=n; i++) {
+            for(int j=0; j<i; j++) {
+                dp[i] = min(dp[i], dp[j] + pren[i] * (prec[i] - prec[j]) + k * (prec[n] - prec[j]));
             }
         }
 
-        return dp[n] + k * totalCost;
+        return dp[n];
     }
 };
