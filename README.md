@@ -160,6 +160,7 @@ Consistent LeetCode problem-solving for DSA and interview preparation..
 | [2215-find-the-difference-of-two-arrays](https://github.com/Raj-PaTel-007/Leetcode-Solutions/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2352-equal-row-and-column-pairs](https://github.com/Raj-PaTel-007/Leetcode-Solutions/tree/master/2352-equal-row-and-column-pairs) |
 | [2516-take-k-of-each-character-from-left-and-right](https://github.com/Raj-PaTel-007/Leetcode-Solutions/tree/master/2516-take-k-of-each-character-from-left-and-right) |
+| [2526-find-consecutive-integers-from-a-data-stream](https://github.com/Raj-PaTel-007/Leetcode-Solutions/tree/master/2526-find-consecutive-integers-from-a-data-stream) |
 | [2830-maximize-the-profit-as-the-salesman](https://github.com/Raj-PaTel-007/Leetcode-Solutions/tree/master/2830-maximize-the-profit-as-the-salesman) |
 | [2857-count-pairs-of-points-with-distance-k](https://github.com/Raj-PaTel-007/Leetcode-Solutions/tree/master/2857-count-pairs-of-points-with-distance-k) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Raj-PaTel-007/Leetcode-Solutions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -593,6 +594,7 @@ Consistent LeetCode problem-solving for DSA and interview preparation..
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/Raj-PaTel-007/Leetcode-Solutions/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [1814-count-nice-pairs-in-an-array](https://github.com/Raj-PaTel-007/Leetcode-Solutions/tree/master/1814-count-nice-pairs-in-an-array) |
 | [2029-stone-game-ix](https://github.com/Raj-PaTel-007/Leetcode-Solutions/tree/master/2029-stone-game-ix) |
+| [2526-find-consecutive-integers-from-a-data-stream](https://github.com/Raj-PaTel-007/Leetcode-Solutions/tree/master/2526-find-consecutive-integers-from-a-data-stream) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/Raj-PaTel-007/Leetcode-Solutions/tree/master/3005-count-elements-with-maximum-frequency) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/Raj-PaTel-007/Leetcode-Solutions/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3084-count-substrings-starting-and-ending-with-given-character](https://github.com/Raj-PaTel-007/Leetcode-Solutions/tree/master/3084-count-substrings-starting-and-ending-with-given-character) |
@@ -734,6 +736,7 @@ Consistent LeetCode problem-solving for DSA and interview preparation..
 | [0307-range-sum-query-mutable](https://github.com/Raj-PaTel-007/Leetcode-Solutions/tree/master/0307-range-sum-query-mutable) |
 | [0355-design-twitter](https://github.com/Raj-PaTel-007/Leetcode-Solutions/tree/master/0355-design-twitter) |
 | [1357-apply-discount-every-n-orders](https://github.com/Raj-PaTel-007/Leetcode-Solutions/tree/master/1357-apply-discount-every-n-orders) |
+| [2526-find-consecutive-integers-from-a-data-stream](https://github.com/Raj-PaTel-007/Leetcode-Solutions/tree/master/2526-find-consecutive-integers-from-a-data-stream) |
 ## Binary Indexed Tree
 |  |
 | ------- |
@@ -777,6 +780,7 @@ Consistent LeetCode problem-solving for DSA and interview preparation..
 |  |
 | ------- |
 | [0918-maximum-sum-circular-subarray](https://github.com/Raj-PaTel-007/Leetcode-Solutions/tree/master/0918-maximum-sum-circular-subarray) |
+| [2526-find-consecutive-integers-from-a-data-stream](https://github.com/Raj-PaTel-007/Leetcode-Solutions/tree/master/2526-find-consecutive-integers-from-a-data-stream) |
 ## Monotonic Queue
 |  |
 | ------- |
@@ -804,6 +808,7 @@ Consistent LeetCode problem-solving for DSA and interview preparation..
 |  |
 | ------- |
 | [0295-find-median-from-data-stream](https://github.com/Raj-PaTel-007/Leetcode-Solutions/tree/master/0295-find-median-from-data-stream) |
+| [2526-find-consecutive-integers-from-a-data-stream](https://github.com/Raj-PaTel-007/Leetcode-Solutions/tree/master/2526-find-consecutive-integers-from-a-data-stream) |
 ## DP on Trees
 |  |
 | ------- |
