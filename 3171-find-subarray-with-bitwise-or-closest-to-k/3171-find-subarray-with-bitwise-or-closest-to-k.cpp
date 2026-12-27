@@ -14,7 +14,7 @@ public:
             }
             st2 = curr;
         }
-        for (auto x : st2) st1.insert(x);
+         for (auto x : st2) st1.insert(x);
 
         int mini = INT_MAX;
         for (auto x : st1) {
