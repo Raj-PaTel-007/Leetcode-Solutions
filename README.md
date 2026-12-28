@@ -129,6 +129,7 @@ Consistent LeetCode problem-solving for DSA and interview preparation..
 | [3842-toggle-light-bulbs](https://github.com/Raj-PaTel-007/Leetcode-Solutions/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Raj-PaTel-007/Leetcode-Solutions/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Raj-PaTel-007/Leetcode-Solutions/tree/master/3882-minimum-xor-path-in-a-grid) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Raj-PaTel-007/Leetcode-Solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 | [4066-maximum-equal-adjacent-pairs-after-at-most-one-replacement](https://github.com/Raj-PaTel-007/Leetcode-Solutions/tree/master/4066-maximum-equal-adjacent-pairs-after-at-most-one-replacement) |
 ## Hash Table
 |  |
@@ -631,6 +632,7 @@ Consistent LeetCode problem-solving for DSA and interview preparation..
 | [3312-sorted-gcd-pair-queries](https://github.com/Raj-PaTel-007/Leetcode-Solutions/tree/master/3312-sorted-gcd-pair-queries) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Raj-PaTel-007/Leetcode-Solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/Raj-PaTel-007/Leetcode-Solutions/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Raj-PaTel-007/Leetcode-Solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Greedy
 |  |
 | ------- |
